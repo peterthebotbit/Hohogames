@@ -1,0 +1,14 @@
+<nav class="bottom-nav" aria-label="Primary navigation">
+    <a class="nav-item <%= active === 'home' ? 'active' : '' %>" href="/" title="Home">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Home</span>
+    </a>
+    <a class="nav-item <%= active === 'browser' ? 'active' : '' %>" href="/search" title="Browser">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><span>Browser</span>
+    </a>
+    <a class="nav-item <%= active === 'settings' ? 'active' : '' %>" href="/settings" title="Settings">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z"/><path d="m19.4 15 .1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.9 1.9 0 0 0-3.2 1.4v.3a2 2 0 1 1-4 0v-.2A1.9 1.9 0 0 0 6.2 18l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.9 1.9 0 0 0 2 12a1.9 1.9 0 0 0 1.4-3.2l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.9 1.9 0 0 0 9.4 4v-.2a2 2 0 1 1 4 0V4a1.9 1.9 0 0 0 3.2 1.4l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1A1.9 1.9 0 0 0 20.8 12 1.9 1.9 0 0 0 19.4 15Z"/></svg><span>Settings</span>
+    </a>
+</nav>
+<style>
+    .bottom-nav{position:fixed;z-index:8;bottom:20px;left:50%;display:flex;gap:6px;padding:6px;transform:translateX(-50%);border:1px solid rgba(255,255,255,.1);border-radius:16px;background:rgba(13,12,17,.82);backdrop-filter:blur(18px);box-shadow:0 12px 36px rgba(0,0,0,.4)}.nav-item{position:relative;display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:11px;color:#8a8a92;text-decoration:none;font-size:11px;transition:all .3s cubic-bezier(.22,1,.36,1)}.nav-item:hover,.nav-item.active{color:#eaeaee;background:rgba(139,92,246,.16);transform:translateY(-2px)}.nav-item.active:after{content:"";position:absolute;bottom:3px;left:50%;width:4px;height:4px;border-radius:50%;background:#8b5cf6;transform:translateX(-50%)}.nav-item svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}@media(max-width:480px){.bottom-nav{bottom:12px}.nav-item{padding:10px 12px}.nav-item span{display:none}}
+</style>
